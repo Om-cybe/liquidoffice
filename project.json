@@ -1,0 +1,25 @@
+{
+  "overview": "LiquidOffice is a full offline-capable productivity suite with a stunning glassmorphism UI. It includes a rich document editor (Word-like), spreadsheet editor (Excel-like), presentation editor (PowerPoint-like), and PDF viewer — all running entirely in the browser with no internet required. Files can be saved locally, imported, and exported.",
+  "features": [
+    "Rich document editor with tables, images, and column layouts",
+    "Spreadsheet editor with formulas, cell formatting, and multi-sheet support",
+    "Presentation editor with slides, themes, and transitions",
+    "PDF viewer with page navigation and zoom",
+    "Save, import, and export files to your device",
+    "Offline-first — works fully without internet",
+    "Liquid glassmorphism UI with smooth animations and frosted glass effects",
+    "Home dashboard with recent files and quick launch"
+  ],
+  "category": "productivity",
+  "tags": [
+    "office",
+    "productivity",
+    "word-processor",
+    "spreadsheet",
+    "presentation",
+    "pdf",
+    "offline",
+    "glassmorphism"
+  ],
+  "last_updated": "2026-05-02T22:13:31.626Z"
+}

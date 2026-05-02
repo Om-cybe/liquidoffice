@@ -1,0 +1,25 @@
+// Version: 1.0.0
+type FileMetadata__245004557 =
+  {
+    createdAt : Int;
+    id : Nat;
+    name : Text;
+    size : Nat;
+    toolType : ToolType__211621812;
+    updatedAt : Int
+  };
+type FileRecord__132143189 =
+  {content : Text; metadata : FileMetadata__245004557};
+type FileRecord__545972953 = FileRecord__132143189;
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type ToolType__211621812 = {#excel; #powerpoint; #word};
+actor {
+  stable counter : {var nextId : Nat};
+  stable files :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?FileRecord__545972953]];
+      var elementIndex : Nat__490723111
+    }
+};

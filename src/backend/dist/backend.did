@@ -1,0 +1,39 @@
+type UpdateFileArgs = 
+ record {
+   content: text;
+   id: nat;
+   name: text;
+ };
+type ToolType = 
+ variant {
+   excel;
+   powerpoint;
+   word;
+ };
+type FileRecord = 
+ record {
+   content: text;
+   metadata: FileMetadata;
+ };
+type FileMetadata = 
+ record {
+   createdAt: int;
+   id: nat;
+   name: text;
+   size: nat;
+   toolType: ToolType;
+   updatedAt: int;
+ };
+type CreateFileArgs = 
+ record {
+   content: text;
+   name: text;
+   toolType: ToolType;
+ };
+service : {
+  createFile: (args: CreateFileArgs) -> (opt FileMetadata);
+  deleteFile: (id: nat) -> (bool);
+  getFile: (id: nat) -> (opt FileRecord) query;
+  listFiles: () -> (vec FileMetadata) query;
+  updateFile: (args: UpdateFileArgs) -> (bool);
+}
